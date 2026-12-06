@@ -6,7 +6,7 @@ I automate identity, SaaS and cloud administration so access is right by default
 
 - 🔐 **Identity & access:** Okta (SSO, SAML, SCIM, group rules), Entra ID, Google Workspace, GitHub Enterprise
 - ☁️ **Cloud & IaC:** AWS, GCP, Terraform, Docker, Kubernetes, Helm, Argo CD
-- ⚙️ **Automation:** Python (REST APIs), Bash, GAM, SOAR workflows, GitHub Actions
+- ⚙️ **Automation:** Python (REST APIs), Bash, Ansible, GAM, SOAR workflows, GitHub Actions
 - 🤖 **AI tooling:** MCP servers that give AI assistants safe, read-only access to IT admin systems
 
 ## What I work on (1,000+ user environment)
@@ -31,11 +31,12 @@ I automate identity, SaaS and cloud administration so access is right by default
 | [gws-drive-migrator](https://github.com/Danielshd/gws-drive-migrator) | Safely consolidate Google shared drives: dry run, permission re-grant, verification gate before delete | Python, Drive API v3 |
 | [it-asset-inventory](https://github.com/Danielshd/it-asset-inventory) | Who has which laptop: lifecycle rules, history, CSV import/export, web page | FastAPI, SQLite, Jinja2 |
 
-**DevOps and cloud**
+**Linux, DevOps and cloud**
 
 | Project | What it does | Built with |
 | --- | --- | --- |
 | [flask-eks-cicd](https://github.com/Danielshd/flask-eks-cicd) | CI/CD for a Flask service on EKS: the image that passes the vulnerability scan is the image that ships, deployed by digest | GitHub Actions, Docker, Trivy, Helm, Argo CD, OIDC |
+| [linux-ops-lab](https://github.com/Danielshd/linux-ops-lab) | One Ubuntu server run like production: hardening, systemd, nginx, Prometheus/Grafana alerting, backups that report to monitoring | Ansible, Molecule, Terraform, Bash, Prometheus |
 | [terraform-aws-modules](https://github.com/Danielshd/terraform-aws-modules) | Secure-by-default AWS modules: SSM instead of SSH, flow logs, KMS, a security scan that fails the build | Terraform, Checkov, GitHub Actions, OIDC |
 
 ## Certifications
