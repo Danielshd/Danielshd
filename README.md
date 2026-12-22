@@ -26,8 +26,8 @@ I automate identity, SaaS and cloud administration so access is right by default
 | --- | --- | --- |
 | [it-admin-mcp](https://github.com/Danielshd/it-admin-mcp) | Read-only MCP server: an AI assistant answers helpdesk and security questions from Okta, Jamf and Freshservice | Python, MCP SDK, httpx, Docker |
 | [okta-jit-access](https://github.com/Danielshd/okta-jit-access) | Just-in-time access: request an Okta group in Slack, manager approves, access expires automatically | FastAPI, SQLite, Slack, Okta API |
-| [saas-offboarding](https://github.com/Danielshd/saas-offboarding) | Offboard a person across Okta, Google Workspace, Slack and Atlassian with a plan, confirmation and audit log | Python, Admin SDK, SCIM |
-| [github-access-auditor](https://github.com/Danielshd/github-access-auditor) | Least-privilege audit of a GitHub org: catch-all teams, outside collaborators, admin sprawl | Python, GitHub REST API |
+| [saas-offboarding](https://github.com/Danielshd/saas-offboarding) | Offboard a person across Okta, Google Workspace, Slack, Atlassian and GitHub with a plan, confirmation and audit log | Python, Admin SDK, SCIM, GraphQL |
+| [github-access-auditor](https://github.com/Danielshd/github-access-auditor) | Least-privilege audit of a GitHub org: catch-all teams, outside collaborators, admin sprawl, changes since the last run | Python, GitHub REST API |
 | [gws-drive-migrator](https://github.com/Danielshd/gws-drive-migrator) | Safely consolidate Google shared drives: dry run, permission re-grant, verification gate before delete | Python, Drive API v3 |
 | [it-asset-inventory](https://github.com/Danielshd/it-asset-inventory) | Who has which laptop: lifecycle rules, history, CSV import/export, web page | FastAPI, SQLite, Jinja2 |
 
